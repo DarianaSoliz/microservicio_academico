@@ -1,0 +1,26 @@
+version: '3.8'
+services:
+  microservicio_academico:
+    build: .
+    container_name: microservicio_academico_app
+    env_file:
+      - .env
+    ports:
+      - "8001:8001"
+    networks:
+      - microservices-network
+    restart: unless-stopped
+    volumes:
+      - .:/app
+    command: >
+      sh -c "
+        echo 'Iniciando microservicio academico...' &&
+        uvicorn app.main:app --host 0.0.0.0 --port 8001 --reload
+      "
+
+networks:
+  microservices-network:
+    external: true
+
+volumes:
+  postgres_data:

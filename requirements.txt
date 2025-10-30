@@ -1,0 +1,24 @@
+# Web Framework
+fastapi==0.115.4
+uvicorn==0.32.0
+
+# Database
+sqlalchemy==2.0.35
+psycopg2-binary==2.9.9
+pyodbc==5.0.1
+
+# HTTP Client
+httpx==0.25.2
+
+# Authentication & Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# Data Validation
+pydantic==2.10.3
+
+# File Upload & Forms
+python-multipart==0.0.6
+
+# Environment Variables
+python-dotenv==1.0.0
